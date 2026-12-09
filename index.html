@@ -5,42 +5,87 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Distraction Free YT</title>
+
+  <link rel="stylesheet" href="border.css">
+  <style>
+    
+    
+
+    .img_bg
+    {
+      margin: 5px;
+      padding: 23px;
+       border: solid 2px  #d1d1d108; 
+       background: #d1d1d182;
+       border-radius: 14px;
+    }
+
+    #live1
+    {
+
+      background:#ffffff82;
+      padding: 30px;
+      border: solid 2px;
+     margin-left:180px ; 
+
+     border-radius: 12px;
+     
+      
+    }
+
+    #h1
+    {
+
+      border-radius: 10px;
+      margin-left: 380px ;
+      background:  #d1d1d182;
+      padding: 5px 100px;
+      border: solid 2px #d1d1d182;
+      
+      width: 390px; 
+      
+    }
+  </style>
 </head>
 
-<body>
+<body class="home_bg">
   <header>
-    <h1> DF YouTube</h1>
+    <h1 class="main_h"> DF YouTube</h1>
+
+    <!-- live link -->
     <a href="https://jayantkore2009-oss.github.io/Distraction-free-youtube/">Live website link</a>
   </header>
 
 
 
-  <section>
-    <span>
+  <section >
+    <span >
 
-      <a href="music.html"><img width="350"
+      <a href="music.html"><img class="img_bg" width="350"
           src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1XwpkExyRd_rAX4jyrD1dYBYlCrtxtuHJdCXWe67QUW-_q6nzalS1uHaI&s=10"
           alt="Music" /></a>
     </span>
-    <span>
+    <span >
 
-      <a href="gaming.html"><img width="350"
+      <a href="gaming.html"><img class="img_bg" width="350"
           src="https://nielseniq.com/wp-content/uploads/sites/4/2022/11/gaming-keyboard-mouse-controller-headphones.jpg"
           alt="Gaming" /></a>
     </span>
 
-    <span>
+    <span >
 
-      <a href="coding.html"><img width="350"
+      <a href="coding.html"><img class="img_bg" width="350"
           src="https://images.squarespace-cdn.com/content/v1/5d72bfd58cd4bf332c64cacd/1613411995205-QG05WDGB1NF2AT3OCGTH/image-asset.jpeg?format=1500w"
           alt="Coding" /></a>
     </span>
 
- <h2>This is the video stored on cloudinary</h2>
+ <h2 id="h1">This is the video stored on cloudinary</h2>
+
 
  
+ 
 
- <video control-list="nodownload" oncontextmenu="return false;" width="500" controls src="https://res.cloudinary.com/oj4uc1hw/video/upload/v1796831545/4K_Free_Waterfalls_-_No_Copyright_Drone_Shots___Royalty_free_drone_shots___free_stock_videos_360p.mp4">Your browser does not support videos</video>
+ <video width="900px" id="live1" control-list="nodownload" oncontextmenu="return false;" width="500" controls src="https://res.cloudinary.com/oj4uc1hw/video/upload/v1796831545/4K_Free_Waterfalls_-_No_Copyright_Drone_Shots___Royalty_free_drone_shots___free_stock_videos_360p.mp4">Your browser does not support videos</video>
       
     <footer>Thanks for visiting site</footer>
   </section>
