@@ -8,8 +8,40 @@
 
   <link rel="stylesheet" href="border.css">
   <style>
-    
-    
+
+    #live_web
+    { color: black;
+      display: inline-block;
+      background: #fafafa;
+      padding:  15px 23px;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    #live_web:hover
+    {
+        transform: scale(1.08);
+    }
+
+    #img_group
+    {
+      padding: 10px 10px;
+      background: #ffffff3f;
+      width: 1195px;
+      margin-left: 15px;
+      border-radius: 40px;
+    }
+
+    #img_h
+    {
+        margin-left: 400px;
+        background: #cfcfcf88;
+        width: 75px;
+        padding: 10px 150px;
+        border-radius: 14px;
+        border: solid, 3px #cfcfcf88;
+    }
 
     .img_bg
     {
@@ -33,7 +65,23 @@
       
     }
 
-    #h1
+
+
+    .live2
+    { width: 400px;
+      background-color:#ffffff82 ;
+      padding: 17px;
+      border-radius: 14px;
+      margin:30px 80px;
+      transition: transform 0.3s ease;
+    }
+    .live2:hover
+    {
+      transform: scale(1.08);
+      background: #a09292;
+    }
+
+    .h2
     {
 
       border-radius: 10px;
@@ -45,6 +93,44 @@
       width: 390px; 
       
     }
+
+    #navigation
+    {
+      margin-top: 10px;
+      background: #ffffffca;;
+      padding:20px 0px; 
+
+      border-radius: 15px;
+
+      
+    }
+
+    .navigation_buttons
+    {
+      display: inline-block;
+      color: rgb(0, 0, 0);
+      font-size: 20px;
+
+      margin: 0px 150px;
+      
+      
+      padding: 8px 25px;
+      background-color: #ffffffca;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      
+ border: 2px solid #ffffffca;
+      border-radius: 10px ;
+    }
+
+    .navigation_buttons:hover
+    {
+       background: #fffdfd94; 
+      
+      
+      transform: scale(1.08);
+
+    }
   </style>
 </head>
 
@@ -52,13 +138,15 @@
   <header>
     <h1 class="main_h"> DF YouTube</h1>
 
-    <!-- live link -->
-    <a href="https://jayantkore2009-oss.github.io/Distraction-free-youtube/">Live website link</a>
+    <!-- live web link -->
+     
+    <a href="https://jayantkore2009-oss.github.io/Distraction-free-youtube/"><span id="live_web">Go to live website </span></a>
   </header>
 
 
 
   <section >
+    <!-- this is the main navigation images -->
     <span >
 
       <a href="music.html"><img class="img_bg" width="350"
@@ -78,17 +166,40 @@
           src="https://images.squarespace-cdn.com/content/v1/5d72bfd58cd4bf332c64cacd/1613411995205-QG05WDGB1NF2AT3OCGTH/image-asset.jpeg?format=1500w"
           alt="Coding" /></a>
     </span>
+<div id="navigation">
 
- <h2 id="h1">This is the video stored on cloudinary</h2>
+  <a href="music.html"><span  class="navigation_buttons">Music  </span></a>
+   <a href="gaming.html"><span class="navigation_buttons">Gaming  </span></a> 
+   <a href="coding.html"><span class="navigation_buttons">Coding </span></a> 
+
+</div>
+
+ <h2 class="h2">This is the video stored on cloudinary</h2>
 
 
  
  
 
  <video width="900px" id="live1" control-list="nodownload" oncontextmenu="return false;" width="500" controls src="https://res.cloudinary.com/oj4uc1hw/video/upload/v1796831545/4K_Free_Waterfalls_-_No_Copyright_Drone_Shots___Royalty_free_drone_shots___free_stock_videos_360p.mp4">Your browser does not support videos</video>
+    
+
+
+ <!-- img section -->
+ <h2 id="img_h">Images</h2>
+ <div id="img_group" >
+
+   <img  class="live2" src="https://res.cloudinary.com/oj4uc1hw/image/upload/v1796916523/Rolls-Royce.jpg" alt="Img cannot load">
       
-    <footer>Thanks for visiting site</footer>
+
+      <img src="https://res.cloudinary.com/oj4uc1hw/image/upload/v1796917095/download.jpg" alt="cannot load img" class="live2">
+<img src="https://res.cloudinary.com/oj4uc1hw/image/upload/v1796917980/rc.jpg" alt="cannot load img" class="live2">
+ 
+<img src="https://res.cloudinary.com/oj4uc1hw/image/upload/v1796916523/Rolls-Royce.jpg" alt="img cannot load " class="live2">
+</div>
   </section>
+
+
+  <footer style="color: white; font-size: 20px;"><i>Thanks for visiting site</i></footer>
 
 
 </body>

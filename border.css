@@ -25,8 +25,14 @@
     margin-left: 500px;
     padding: 30px;
     padding-right: 10px;
-    background: #d4d4d4;border-radius: 20px;
+    background: #ffffff;border-radius: 20px;
+transition: transform 0.3s ease;
+}
 
+.main_h:hover
+{
+    
+    transform: scale(1.2);
 }
 
 
