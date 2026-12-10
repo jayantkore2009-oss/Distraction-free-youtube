@@ -1,11 +1,4 @@
-* {
-  box-sizing: border-box;
-  max-width: 100%; /* Koi bhi box, image ya video screen se bahar nahi jayega */
-}
 
-img, video {
-  height: auto;    /* Width kam hone par height apne aap adjust hogi */
-}
 
 /* Poore page par lagane ke liye 'body' use karo, ya sirf section ke liye 'section' */
  body {
